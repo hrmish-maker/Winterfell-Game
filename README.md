@@ -27,6 +27,7 @@ public class WinterfellDefensesStarter {
     }
 
     public static void main(String[] args) {
+
         int[] winterfellWalls = {10, 5, 15, 7, 13, 2, 18, 20,19};
 
         BinarySearchTree bst = new BinarySearchTree(winterfellWalls);
@@ -43,3 +44,8 @@ public class WinterfellDefensesStarter {
         System.out.println("Sum of Vulnerabilities in Range: " + totalSum);
     }
 }
+
+
+
+
+<img width="731" height="380" alt="Screenshot 2026-11-29 133350" src="https://github.com/user-attachments/assets/5bd427a4-98b3-4d02-8119-4dadef5f34c9" />
