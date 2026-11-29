@@ -1,13 +1,16 @@
 Overview:
+
 The Winterfell Defenses Game is a Game of Thrones-themed game where the main objective is that Winterfell's 
 walls have weakness values and you are trying to find all the walls whose values fall in a certain range
 then add them up.
 
 Program Background:
+
 After my first Hulk Smash game, the next project chosen was a Game of Thrones-themed game, so my goal was to create
 a Binary Search Tree from wall weakness values, search for wall with very high weakness, and print a defense report.
 
 Challenges Overcome:
+
 When creating the Binary Search Tree for this game, one major hurdle I ran into was to keep track of the
 weakness values, so I used the sumOfWallWeakness() function to check the Binary Search Tree and check 
 if a node is between low and high, and add it to the list of wall values to put in the Binary Search 
