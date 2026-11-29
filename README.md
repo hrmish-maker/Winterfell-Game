@@ -1,3 +1,11 @@
+<img width="474" height="230" alt="WinterFell" src="https://github.com/user-attachments/assets/c5be452d-2d83-4119-ae66-5ad5632ba7de" />
+
+
+
+
+
+
+
 Overview:
 
 The Winterfell Defenses Game is a Game of Thrones-themed game where the main objective is that Winterfell's 
